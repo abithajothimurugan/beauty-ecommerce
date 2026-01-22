@@ -1,0 +1,31 @@
+:root {
+  --blue-main: #7c3aed;
+  /* Primary Purple */
+  --blue-dark: #5b21b6;
+  /* Dark Purple */
+  --blue-light: #ede9fe;
+  /* Light Purple */
+  --text-dark: #2e1065;
+  /* Deep Purple Text */
+  --text-muted: #6b7280;
+  /* Muted Gray */
+  --border-soft: #ddd6fe;
+  /* Soft Purple Border */
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  background-color: #f8fafc;
+  color: var(--text-dark);
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
