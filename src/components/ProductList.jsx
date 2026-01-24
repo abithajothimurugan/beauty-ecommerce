@@ -9,7 +9,7 @@ const ProductList = () => {
             {products.map((p) => (
                 <div key={p._id} className="product-card">
                     <img
-                        src={`http://localhost:5000/${p.images[0]}`}
+                        src={`https://ecommerce-backend-oqca.onrender.com/${p.images[0]}`}
                         alt={p.productName}
                     />
                     <h4>{p.productName}</h4>

@@ -9,7 +9,7 @@ const UserOrders = () => {
 
     const fetchOrders = async () => {
         try {
-            const res = await axios.get("http://localhost:5000/api/order", {
+            const res = await axios.get("https://ecommerce-backend-oqca.onrender.com/api/order", {
                 headers: { Authorization: `Bearer ${token}` },
             });
             setOrders(res.data);
@@ -51,7 +51,7 @@ const UserOrders = () => {
                                     <img
                                         src={
                                             item.productId.images?.[0]
-                                                ? `http://localhost:5000/${item.productId.images[0]}`
+                                                ? `https://ecommerce-backend-oqca.onrender.com/${item.productId.images[0]}`
                                                 : "https://via.placeholder.com/60"
                                         }
                                         alt={item.productId.productName}

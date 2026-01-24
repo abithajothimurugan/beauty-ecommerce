@@ -15,7 +15,7 @@ const Cart = () => {
         if (!token) return;
 
         try {
-            const res = await axios.get("http://localhost:5000/api/cart", {
+            const res = await axios.get("https://ecommerce-backend-oqca.onrender.com/api/cart", {
                 headers: { Authorization: `Bearer ${token}` },
             });
 
@@ -43,7 +43,7 @@ const Cart = () => {
         if (!token) return;
 
         try {
-            await axios.delete(`http://localhost:5000/api/cart/${itemId}`, {
+            await axios.delete(`https://ecommerce-backend-oqca.onrender.com/api/cart/${itemId}`, {
                 headers: { Authorization: `Bearer ${token}` },
             });
             alert("Item removed from cart");
@@ -63,7 +63,7 @@ const Cart = () => {
 
         try {
             const res = await axios.post(
-                "http://localhost:5000/api/order/create",
+                "https://ecommerce-backend-oqca.onrender.com/api/order/create",
                 { address },
                 { headers: { Authorization: `Bearer ${token}` } }
             );
@@ -81,7 +81,7 @@ const Cart = () => {
                 handler: async function (response) {
                     try {
                         await axios.post(
-                            "http://localhost:5000/api/order/verify",
+                            "https://ecommerce-backend-oqca.onrender.com/api/order/verify",
                             {
                                 razorpay_order_id: response.razorpay_order_id,
                                 razorpay_payment_id: response.razorpay_payment_id,
@@ -129,7 +129,7 @@ const Cart = () => {
                                     <img
                                         src={
                                             product.images?.[0]
-                                                ? `http://localhost:5000/${product.images[0]}`
+                                                ? `https://ecommerce-backend-oqca.onrender.com/${product.images[0]}`
                                                 : "https://via.placeholder.com/100"
                                         }
                                         alt={product.productName}

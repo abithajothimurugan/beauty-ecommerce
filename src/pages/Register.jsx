@@ -16,7 +16,7 @@ const Register = () => {
     const handleRegister = async (e) => {
         e.preventDefault();
         try {
-            const { data } = await axios.post("http://localhost:5000/api/auth/register", {
+            const { data } = await axios.post("https://ecommerce-backend-oqca.onrender.com/api/auth/register", {
                 name, email, password,
             });
 
@@ -30,7 +30,7 @@ const Register = () => {
     const handleVerifyOtp = async (e) => {
         e.preventDefault();
         try {
-            const { data } = await axios.post("http://localhost:5000/api/auth/verify-otp", {
+            const { data } = await axios.post("https://ecommerce-backend-oqca.onrender.com/api/auth/verify-otp", {
                 email, otp,
             });
             setMessage(data.message);

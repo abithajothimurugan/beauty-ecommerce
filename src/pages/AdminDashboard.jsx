@@ -1,71 +1,7 @@
-// import React, { useEffect, useState } from "react";
-// import axios from "axios";
-
-// const API = "http://localhost:5000/api";
-
-// const AdminDashboard = () => {
-//     const [counts, setCounts] = useState({
-//         users: 0,
-//         products: 0,
-//         orders: 0,
-//     });
-
-//     useEffect(() => {
-//         const token = localStorage.getItem("token");
-//         const config = { headers: { Authorization: `Bearer ${token}` } };
-
-//         // USERS
-//         axios.get(`${API}/auth/countUser`, config)
-//             .then(res =>
-//                 setCounts(prev => ({ ...prev, users: res.data.count }))
-//             )
-//             .catch(err => console.error("User count error:", err));
-
-//         // PRODUCTS
-//         axios.get(`${API}/products/countProduct`, config)
-//             .then(res =>
-//                 setCounts(prev => ({ ...prev, products: res.data.count }))
-//             )
-//             .catch(err => console.error("Product count error:", err));
-
-//         // ORDERS
-//         axios.get(`${API}/order/count`, config)
-
-//             .then(res =>
-//                 setCounts(prev => ({ ...prev, orders: res.data.count }))
-//             )
-//             .catch(err => console.error("Order count error:", err));
-//     }, []);
-
-//     return (
-//         <>
-//             <h2>Admin Dashboard</h2>
-//             <div className="admin-cards">
-//                 <Card title="Users" count={counts.users} />
-//                 <Card title="Products" count={counts.products} />
-//                 <Card title="Orders" count={counts.orders} />
-//             </div>
-//         </>
-//     );
-// };
-
-// const Card = ({ title, count }) => (
-//     <div className="admin-card">
-//         <h3>{title}</h3>
-//         <p>{count}</p>
-//     </div>
-// );
-
-// export default AdminDashboard;
-
-
-
-
-
 import React, { useEffect, useState } from "react";
 import axios from "axios";
 
-const API = "http://localhost:5000/api";
+const API = "https://ecommerce-backend-oqca.onrender.com/api";
 
 const AdminDashboard = () => {
     const [counts, setCounts] = useState({

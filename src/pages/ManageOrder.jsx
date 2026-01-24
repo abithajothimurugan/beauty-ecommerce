@@ -10,7 +10,7 @@ const ManageOrder = () => {
 
     const fetchOrders = async () => {
         try {
-            const res = await axios.get("http://localhost:5000/api/order/all", {
+            const res = await axios.get("https://ecommerce-backend-oqca.onrender.com/api/order/all", {
                 headers: { Authorization: `Bearer ${token}` },
             });
             setOrders(res.data);
@@ -25,7 +25,7 @@ const ManageOrder = () => {
     const updateDeliveryStatus = async (orderId, status) => {
         try {
             await axios.put(
-                `http://localhost:5000/api/order/${orderId}/delivery`,
+                `https://ecommerce-backend-oqca.onrender.com/api/order/${orderId}/delivery`,
                 { deliveryStatus: status },
                 { headers: { Authorization: `Bearer ${token}` } }
             );
@@ -77,7 +77,7 @@ const ManageOrder = () => {
                                 <img
                                     src={
                                         item.productId.images?.[0]
-                                            ? `http://localhost:5000/${item.productId.images[0]}`
+                                            ? `https://ecommerce-backend-oqca.onrender.com/${item.productId.images[0]}`
                                             : "https://via.placeholder.com/50"
                                     }
                                     alt={item.productId.productName}

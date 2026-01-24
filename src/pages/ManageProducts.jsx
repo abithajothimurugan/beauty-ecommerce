@@ -1,8 +1,8 @@
 import { useEffect, useState } from "react";
 import AdminLayout from "./AdminLayout";
 
-const API = "http://localhost:5000/api/products";
-const IMAGE_URL = "http://localhost:5000/"; // adjust if needed
+const API = "https://ecommerce-backend-oqca.onrender.com/api/products";
+const IMAGE_URL = "https://ecommerce-backend-oqca.onrender.com/"; // adjust if needed
 
 export default function ManageProducts() {
     const [products, setProducts] = useState([]);

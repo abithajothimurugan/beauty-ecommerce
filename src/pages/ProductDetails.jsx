@@ -13,7 +13,7 @@ const ProductDetails = () => {
 
     const fetchProduct = async () => {
         try {
-            const res = await axios.get(`http://localhost:5000/api/products/${id}`);
+            const res = await axios.get(`https://ecommerce-backend-oqca.onrender.com/api/products/${id}`);
             setProduct(res.data);
         } catch (err) {
             console.error(err);
@@ -31,7 +31,7 @@ const ProductDetails = () => {
 
         try {
             const res = await axios.post(
-                "http://localhost:5000/api/cart",
+                "https://ecommerce-backend-oqca.onrender.com/api/cart",
                 { productId: product._id, quantity },
                 { headers: { Authorization: `Bearer ${token}` } }
             );
@@ -52,7 +52,7 @@ const ProductDetails = () => {
                 {product.images.map((img, idx) => (
                     <img
                         key={idx}
-                        src={`http://localhost:5000/${img}`}
+                        src={`https://ecommerce-backend-oqca.onrender.com/${img}`}
                         alt={`${product.productName}-${idx}`}
                     />
                 ))}

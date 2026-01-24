@@ -1,8 +1,9 @@
-import hero from '../assets/hero1.webp'
-import hero2 from '../assets/hero2.avif'
-import hero3 from '../assets/hero3.webp'
-import hero4 from '../assets/hero4.webp'
-import hero5 from '../assets/hero5.avif'
+import hero from '../../public/assets/hero1.avif'
+import hero2 from '../../public/assets/nhero1.avif'
+import hero3 from '../../public/assets/nhero2.avif'
+import hero4 from '../../public/assets/nhero3.avif'
+import hero5 from '../../public/assets/nhero5.avif'
+
 
 import { useContext, useEffect, useState } from "react";
 import axios from "axios";
@@ -11,15 +12,15 @@ import { Link } from "react-router-dom";
 
 const heroImages = [
     {
-        image: hero3
-    },
-    {
-        image: hero4
-    },
-    {
         image: hero
-    }, {
+    },
+    {
         image: hero2
+    },
+    {
+        image: hero3
+    }, {
+        image: hero4
     }, {
         image: hero5
     },
@@ -50,7 +51,7 @@ const Home = () => {
             if (filters.maxPrice) query += `&maxPrice=${filters.maxPrice}`;
 
             const res = await axios.get(
-                `http://localhost:5000/api/products/getproducts?${query}`
+                `https://ecommerce-backend-oqca.onrender.com/api/products/getproducts?${query}`
             );
             setProducts(res.data.data || []);
         } catch (err) {
@@ -102,7 +103,7 @@ const Home = () => {
                             <i className="fa-solid fa-share share-icon"></i>
                             <Link to={`/product/${p._id}`}>
                                 <img
-                                    src={`http://localhost:5000/${p.images?.[0] || ""}`}
+                                    src={`https://ecommerce-backend-oqca.onrender.com/${p.images?.[0] || ""}`}
                                     alt={p.productName}
                                 />
                                 <h3>{p.productName}</h3>

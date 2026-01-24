@@ -1,8 +1,9 @@
  import React from "react";
- import heroImg from "../assets/about1.webp"; // add your hero image
- import missionImg from "../assets/about2.webp"; // add mission image
- import visionImg from "../assets/about.webp"; // add vision image
- import vdo from "../assets/vdoabout.mp4"
+import hero from '../../public/assets/nabout1.avif'
+import hero1 from '../../public/assets/nabout2.avif'
+import hero2 from '../../public/assets/nabout.avif'
+import vdo from '../../public/assets/vdoabout.mp4'
+
 
  const AboutUs = () => {
      return (
@@ -10,7 +11,7 @@
 
              {/* Hero Section */}
              <div className="about-hero modern-hero">
-                 <img src={heroImg} alt="Benevra Beauty" className="hero-img" />
+                 <img src={hero} alt="Benevra Beauty" className="hero-img" />
                  <div className="hero-text">
                      <h1>About Benevra</h1>
                      <p>Your destination for premium beauty, skincare, and cosmetics products.</p>
@@ -29,7 +30,7 @@
                          </p>
                      </div>
                      <div className="section-img">
-                         <img src={missionImg} alt="Our Mission" />
+                         <img src={hero1} alt="Our Mission" />
                      </div>
                  </div>
              </section>
@@ -38,7 +39,7 @@
              <section className="about-section modern-section reverse">
                  <div className="section-content">
                      <div className="section-img">
-                         <img src={visionImg} alt="Our Vision" />
+                         <img src={hero2} alt="Our Vision" />
                      </div>
                      <div className="section-text">
                          <h2>Our Vision</h2>

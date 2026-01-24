@@ -14,7 +14,7 @@ export default function ManageUsers() {
             const token = localStorage.getItem("token");
             if (!token) throw new Error("No token found. Please login as admin.");
 
-            const res = await fetch("http://localhost:5000/api/auth/allUser", {
+            const res = await fetch("https://ecommerce-backend-oqca.onrender.com/api/auth/allUser", {
                 method: "GET",
                 headers: { Authorization: `Bearer ${token}` },
             });
