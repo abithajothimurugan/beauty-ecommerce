@@ -1,4 +1,5 @@
 import React from "react";
+import { Link } from "react-router-dom";
 
 export default function Footer() {
     return (
@@ -18,9 +19,9 @@ export default function Footer() {
                 <div className="footer-section">
                     <h3 className="footer-section-title">Quick Links</h3>
                     <ul className="footer-list">
-                        <li><a href="/" className="footer-link">Home</a></li>
-                        <li><a href="/about" className="footer-link">About Us</a></li>
-                        <li><a href="/contact" className="footer-link">Contact</a></li>
+                        <li><Link to="/" className="footer-link">Home</Link></li>
+                        <li><Link to="/about" className="footer-link">About Us</Link></li>
+                        <li><Link to="/contact" className="footer-link">Contact</Link></li>
                     </ul>
                 </div>
 
